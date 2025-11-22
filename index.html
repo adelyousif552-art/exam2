@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+<div class="home min-vh-100">
+   <nav  class="navbar bg-white h-100  position-fixed top-0 start-0 ">
+  <div class="container d-flex flex-column justify-content-between h-100 m-0 ">
+    <img src="./images/logo.png" class="col-8 " alt="emoji">
+    <button id="nav_btn" class="navbar-toggler " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon "></span>
+    </button>
+    <div class="d-flex flex-column row-gap-2">
+        <i class="fa-solid fa-globe"></i>
+        <i class="fa-solid fa-share-nodes"></i>
+    </div>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      
+      <div class="offcanvas-body bg-black d-flex  flex-column justify-content-between">
+       <div>
+         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+           <li class="nav-item">
+            <a id="btn_search" class="nav-link" href="#">Search</a>
+          </li>
+            <li class="nav-item">
+            <a id='btn_cat'class="nav-link" href="#">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="btn_area" href="#">Area</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" id="ing" href="#">Ingredients</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" id="contact" href="#">Contact Us</a>
+          </li>
+           
+         
+         
+        </ul>
+       </div>
+          <div class="text-white">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+            <p>Copyright Â© 2019 All  Rights<br/>
+Reserved.</p>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="see"  class="meals position-relative">
+  <div id="search_data" class="pt-5">
+   
+  </div>
+ 
+    <div class="container">
+        <div class="row gy-3 py-5" id="data">
+          <div class="spinner min-vh-100  d-flex justify-content-center align-items-center "><span class="loader"></span></div>
+            
+        </div>
+    </div>
+</section>
+<section>
+  <div class="container">
+    <div class="row gy-3">
+     
+    </div>
+  </div>
+</section>
+</div>
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
